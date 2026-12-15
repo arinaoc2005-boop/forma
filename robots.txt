@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arinaoc2005-boop.github.io/forma/sitemap.xml
